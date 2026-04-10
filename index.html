@@ -8,6 +8,7 @@
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <title>Cuidado de la piel - Skincare</title>
 </head>
 
@@ -53,9 +54,10 @@
             <div class="card">
                 <img src="assets/CremaHidratante.webp" class="card-img-top" alt="CeraVe Crema Hidratante">
                 <div class="card-body">
-                    <h5 class="card-title">Producto1</h5>
+                    <h5 class="card-title">CeraVe Crema hidratante</h5>
                     <p style="color:darkolivegreen"> $ 79.900</p>
-                    <button type="button" class="btn btn-success btn-sm">Agregar al carrito</button>
+                    <button type="button" class="btn btn-success btn-sm agregar-carrito" data-nombre="CeraVe Crema hidratante: $"
+                        data-precio="79900">Agregar al carrito</button>
                 </div>
             </div>
         </div>
@@ -63,10 +65,10 @@
             <div class="card">
                 <img src="assets/Contorno de ojos.jpg" class="card-img-top" alt="Contorno de ojos - sesderma">
                 <div class="card-body">
-                    <h5 class="card-title">Producto2</h5>
-                    <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
-                        additional content. This content is a little bit longer.</p>
-                    <button type="button" class="btn btn-success btn-sm">Agregar al carrito</button>
+                    <h5 class="card-title">Sesderma: Contorno de ojos</h5>
+                    <p style="color:darkolivegreen"> $ 180.900</p>
+                    <button type="button" class="btn btn-success btn-sm agregar-carrito" data-nombre="Sesderma: Contorno de ojos: $"
+                        data-precio="180900">Agregar al carrito</button>
                 </div>
             </div>
         </div>
@@ -74,11 +76,10 @@
             <div class="card">
                 <img src="assets/cremaretinolpons.webp" class="card-img-top" alt="Crema retinol - ponds">
                 <div class="card-body">
-                    <h5 class="card-title">Card title</h5>
-                    <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
-                        additional content.</p>
-                    <button type="button" class="btn btn-success btn-sm">Agregar al carrito</button>
-
+                    <h5 class="card-title">Pond's: Hexyl-Retinol</h5>
+                    <p style="color:darkolivegreen"> $ 77.500</p>
+                    <button type="button" class="btn btn-success btn-sm agregar-carrito" data-nombre="Pond's: Hexyl-Retinol: $"
+                        data-precio="77500">Agregar al carrito</button>
                 </div>
             </div>
         </div>
@@ -86,26 +87,27 @@
             <div class="card">
                 <img src="assets/Serumponds.webp" class="card-img-top" alt="Serum - ponds">
                 <div class="card-body">
-                    <h5 class="card-title">Card title</h5>
-                    <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
-                        additional content. This content is a little bit longer.</p>
-                    <button type="button" class="btn btn-success btn-sm">Agregar al carrito</button>
+                    <h5 class="card-title">Pond's: Serum Acido Hialuronico</h5>
+                    <p style="color:darkolivegreen"> $ 90.530</p>
+                    <button type="button" class="btn btn-success btn-sm agregar-carrito" data-nombre="Pond's: Serum Acido Hialuronico: $"
+                        data-precio="90530">Agregar al carrito</button>
                 </div>
             </div>
         </div>
     </div>
-
-    <section class="contenedorCarrito">
+    <br>
+    <section class="agregadosCarrito" >
         <h3><i class="fa-solid fa-cart-shopping" style="color: rgb(3, 3, 3);"></i> Carrito</h3>
-        <ol class="list-group list-group-numbered">
-            <li class="list-group-item">Producto1</li>
-        </ol>
+        <ul id="listaCarrito" class="listaNumerada"></ul>
+        <span id="total">Total: $0</span>
+        <button type="button" id="btnVaciar" class="btn btn-danger">Vacia el carrito</button>
     </section>
 
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
+    <script src="app.js"></script>
 </body>
 
 </html>
